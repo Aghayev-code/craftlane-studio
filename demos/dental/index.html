@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morrow Dental | Private dental clinic in Leslieville, Toronto</title>
+<meta name="description" content="A small private dental clinic in Toronto with published fees and unhurried appointments. Concept project by Craftlane Studio.">
+<link rel="icon" href="img/icon.svg"><link rel="preload" href="fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="concept">Concept project by Craftlane Studio<span>. Morrow Dental is a fictional clinic.</span></p>
+<div class="bar"><span id="open"></span><a href="tel:+14165550119">In pain today? (416) 555-0119</a></div>
+<header><a class="logo" href="#main"><img src="img/icon.svg" alt="">Morrow Dental</a><button class="burger" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="#care">Care</a><a href="#fees">Fees</a><a href="#dentists">Dentists</a><a href="#clinic">Clinic</a><a class="btn" href="#request">Request an appointment</a></nav></header>
+<main id="main">
+<section class="hero"><div><h1>Dentistry without the dread.</h1><p>A small private clinic in Leslieville. Longer appointments, fees you can read before you come, and a dentist who explains things while you are sitting up.</p><a class="btn" href="#request">Request an appointment</a><a class="tx" href="#care">What do I need?</a></div><img src="img/hero.jpg" alt="Person smiling in natural light" fetchpriority="high"></section>
+
+<section class="guide" id="care"><h2>What brings you in?</h2><div class="gd"><ul id="why" role="tablist" aria-orientation="vertical"></ul><div class="card" id="card" role="tabpanel" aria-live="polite"></div></div></section>
+
+<section class="first"><img src="img/clinic-1.jpg" alt="Bright treatment room" loading="lazy"><div><h2>Your first hour</h2><ol><li><b>A chat, chair upright</b><span>10 min</span><p>What worries you, what has gone wrong before, what you want.</p></li><li><b>Photos and any x-rays you need</b><span>15 min</span><p>You see them on the screen as we take them.</p></li><li><b>A full check</b><span>20 min</span><p>Teeth, gums, bite and jaw. Say stop at any time and we stop.</p></li><li><b>A written plan</b><span>15 min</span><p>What needs doing, what can wait, and what each option costs.</p></li></ol></div></section>
+
+<section class="fees" id="fees"><div><h2>Fees, in the open</h2><p>These are our usual private fees in Canadian dollars. Your written plan always has the exact figure, and nothing starts until you agree.</p><label for="q">Find a treatment</label><input id="q" type="search" placeholder="Try crown or whitening"></div><table><thead><tr><th scope="col">Treatment</th><th scope="col">Time</th><th scope="col">Fee</th></tr></thead><tbody id="ft"></tbody></table></section>
+
+<section class="docs" id="dentists"><h2>Two dentists. You choose, and you keep them.</h2><div><article><img src="img/dentist-1.jpg" alt="Portrait of Dr. Helen Marsh" loading="lazy"><h3>Dr. Helen Marsh</h3><p>General and restorative dentistry. Sees most of our nervous patients, and used to be one.</p><p class="l">English, French</p></article><article><img src="img/dentist-2.jpg" alt="Portrait of Dr. Sameer Rao" loading="lazy"><h3>Dr. Sameer Rao</h3><p>Implants, crowns and complicated old fillings. Draws everything on paper before he picks up a tool.</p><p class="l">English, Hindi</p></article></div></section>
+
+<section class="clinic" id="clinic"><div><h2>The clinic</h2><p>Ground floor, step-free from the street, with one wide surgery for wheelchairs and prams. Streetcar stops outside. Two parking spaces behind.</p><p>871 Queen Street East (fictional address)<br>Leslieville, Toronto</p><p><a href="tel:+14165550119">(416) 555-0119</a><br><a href="mailto:care@morrowdental.example">care@morrowdental.example</a></p></div><table><caption>Opening hours</caption><tbody id="hours"></tbody></table><img src="img/clinic-2.jpg" alt="Bright surgery with two chairs" loading="lazy"></section>
+
+<section class="req" id="request"><div><h2>Request an appointment</h2><p>We reply within one working day with two or three times to choose from. For swelling, bleeding that will not stop, or trouble breathing, go to an emergency department first.</p></div>
+<form id="rf" novalidate><label class="full">Reason for visit<select name="why" id="rs"></select></label><fieldset class="full"><legend>Who would you like to see?</legend><label><input type="radio" name="who" value="either dentist" checked><span>Either</span></label><label><input type="radio" name="who" value="Dr. Marsh"><span>Dr. Marsh</span></label><label><input type="radio" name="who" value="Dr. Rao"><span>Dr. Rao</span></label></fieldset><label>Name<input name="name" required autocomplete="name"></label><label>Phone<input name="tel" type="tel" required autocomplete="tel" pattern="[\d\s+()\-]{7,}"></label><label class="full ck"><input type="checkbox" name="nerv"><span>I get nervous. Please book me extra time.</span></label><button class="btn full">Send request</button><p class="msg full" role="status"></p><p class="full nt">Please do not include medical details here. We will ask by phone.</p></form></section>
+</main>
+<footer><p class="fl">Morrow Dental</p><p>Concept project designed and built by Craftlane Studio. The clinic, its dentists and its fees are fictional. People pictured are models in stock photos. This page is not medical advice.</p></footer>
+<script src="js/main.js"></script></body></html>

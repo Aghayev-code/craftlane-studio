@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velm | Skin studio in Fitzroy, Melbourne</title>
+<meta name="description" content="Considered facials and skin treatments in a two-room studio in Fitzroy. Concept project by Craftlane Studio.">
+<link rel="icon" href="img/icon.svg"><link rel="preload" href="fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="concept">Concept project by Craftlane Studio<span>. Velm is a fictional studio.</span></p>
+<header><a class="logo" href="#main">Velm</a><nav aria-label="Main"><a href="#treatments">Treatments</a><a href="#read">Where to start</a><a href="#studio">Studio</a><a class="cta" href="#visit">Request a time</a></nav></header>
+<main id="main">
+<section class="hero"><img class="big" src="img/hero.jpg" alt="Close portrait of a woman with bare, healthy skin" fetchpriority="high"><h1>Skin, <em>left alone</em> just enough.</h1><div class="lead"><p>A two-room skin studio in Fitzroy. We do fewer treatments, more slowly, and we will tell you when you do not need one.</p><a class="cta" href="#visit">Request a time</a></div></section>
+
+<section class="read" id="read"><h2>Where should you start?</h2><div class="rd"><div>
+<fieldset><legend>My skin feels mostly</legend><label><input type="radio" name="feel" value="dry" checked><span>tight</span></label><label><input type="radio" name="feel" value="red"><span>reactive</span></label><label><input type="radio" name="feel" value="clog"><span>congested</span></label><label><input type="radio" name="feel" value="dull"><span>tired</span></label></fieldset>
+<fieldset><legend>and I have</legend><label><input type="radio" name="time" value="s"><span>under an hour</span></label><label><input type="radio" name="time" value="l" checked><span>all the time in the world</span></label></fieldset></div>
+<div class="ans" id="ans" aria-live="polite"></div></div></section>
+
+<section class="treat" id="treatments"><div class="tl"><h2>Treatments</h2><p>Every first visit starts with fifteen minutes of questions. It is included.</p></div><ul id="tlist"></ul><div class="float" aria-hidden="true"><img src="img/t-1.jpg" alt=""></div></section>
+
+<section class="gal" aria-label="Gallery"><img src="img/g-1.jpg" alt="Tulips, a candle and rolled towels" loading="lazy"><img src="img/g-2.jpg" alt="Oil dropped into an open palm" loading="lazy"><img src="img/g-3.jpg" alt="Warm stones laid along a back" loading="lazy"><img src="img/g-4.jpg" alt="Smiling client with bare skin" loading="lazy"></section>
+
+<section class="studio" id="studio"><img src="img/founder.jpg" alt="Portrait of Mira Halloran, dermal therapist" loading="lazy"><div><h2>One pair of hands</h2><p>Mira Halloran is a dermal therapist. She opened Velm after years in busy clinics where nobody had time to look closely.</p><p>There is one booking at a time, no retail pressure, and a written note after each visit with what we did and what to leave alone at home.</p><p class="sm">We do not treat active infections or suspicious moles. If we see something a doctor should look at, we will say so and stop.</p></div></section>
+
+<section class="visit" id="visit"><div><h2>Request a time</h2><p>Tell us what suits. Mira replies personally, usually the same evening.</p><address>Rear 88 Gore Street (fictional address)<br>Fitzroy, Melbourne<br><a href="tel:+61370100142">(03) 7010 0142</a><br><a href="mailto:hello@velm.example">hello@velm.example</a></address><p>Tuesday to Friday, 10 am to 7 pm<br>Saturday, 9 am to 4 pm</p></div>
+<form id="vf" novalidate><label>Treatment<select name="t" id="tsel"></select></label><fieldset class="dd"><legend>A day that suits</legend><div id="dates"></div></fieldset><fieldset class="dd"><legend>Part of the day</legend><div><label><input type="radio" name="part" value="morning" checked><span>Morning</span></label><label><input type="radio" name="part" value="afternoon"><span>Afternoon</span></label><label><input type="radio" name="part" value="evening"><span>Evening</span></label></div></fieldset><div class="two"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label></div><label>Anything we should know about your skin?<textarea name="n" rows="3"></textarea></label><button class="cta">Send request</button><p class="msg" role="status"></p></form></section>
+</main>
+<footer><p class="fl">Velm</p><p>Concept project designed and built by Craftlane Studio. The studio, its therapist and its prices are fictional. People pictured are models in stock photos. Nothing here is medical advice.</p></footer>
+<dialog id="dlg"><button class="x" aria-label="Close">Close</button><div id="dc"></div></dialog>
+<script src="js/main.js"></script></body></html>

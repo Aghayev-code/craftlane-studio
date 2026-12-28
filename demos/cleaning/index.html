@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tidewell | Home and office cleaning in Austin</title>
+<meta name="description" content="Home and office cleaning in Austin with a price you can see before you book. Concept project by Craftlane Studio.">
+<link rel="icon" href="img/icon.svg"><link rel="preload" href="fonts/Gabarito.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="concept">Concept project by Craftlane Studio<span>. Tidewell is a fictional company.</span></p>
+<header><a class="logo" href="#main"><img src="img/icon.svg" alt="">Tidewell</a>
+<nav id="nav"><a href="#homes">Homes</a><a href="#workplaces">Workplaces</a><a href="#area">Service area</a><a href="#questions">Questions</a></nav>
+<a class="tel" href="tel:+15125550163">(512) 555-0163</a><a class="btn" href="#quote">Get my price</a><button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button></header>
+<main id="main">
+<section class="hero">
+  <div class="window"><img src="img/room.jpg" alt="Bright, tidy living room in daylight" fetchpriority="high"><canvas id="fog" aria-hidden="true"></canvas><span class="bar h"></span><span class="bar v"></span>
+  <button id="again">Fog it up again</button></div>
+  <div class="copy"><h1>Come home to clean.</h1><p>Homes and small offices across Austin, cleaned by the same two people every visit. See your price in under a minute.</p><a class="btn big" href="#quote">Get my price</a><p class="hint">Go on, wipe the window.</p></div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="qleft"><h2>What will it cost?</h2>
+    <div class="seg" role="radiogroup" aria-label="What are we cleaning?"><label><input type="radio" name="kind" value="home" checked><span>My home</span></label><label><input type="radio" name="kind" value="office"><span>My workplace</span></label></div>
+    <div class="qhome"><div class="step"><b id="bl">Bedrooms</b><button data-s="bed" data-d="-1" aria-label="Fewer bedrooms">−</button><output id="bed">2</output><button data-s="bed" data-d="1" aria-label="More bedrooms">+</button></div>
+    <div class="step"><b>Bathrooms</b><button data-s="bath" data-d="-1" aria-label="Fewer bathrooms">−</button><output id="bath">1</output><button data-s="bath" data-d="1" aria-label="More bathrooms">+</button></div></div>
+    <div class="qoffice" hidden><label class="range"><b>Floor space <output id="sqo">1,500 sq ft</output></b><input type="range" id="sq" min="500" max="6000" step="250" value="1500"></label></div>
+    <fieldset class="freq"><legend>How often?</legend><label><input type="radio" name="freq" value="once"><span>Just once</span></label><label><input type="radio" name="freq" value="month"><span>Monthly<small>10% off</small></span></label><label><input type="radio" name="freq" value="fort" checked><span>Every 2 weeks<small>15% off</small></span></label><label><input type="radio" name="freq" value="week"><span>Weekly<small>20% off</small></span></label></fieldset>
+    <fieldset class="ext"><legend>Add anything?</legend><label><input type="checkbox" value="35" data-n="Inside the oven"><span>Inside the oven <em>$35</em></span></label><label><input type="checkbox" value="30" data-n="Inside the fridge"><span>Inside the fridge <em>$30</em></span></label><label><input type="checkbox" value="45" data-n="Interior windows"><span>Interior windows <em>$45</em></span></label><label><input type="checkbox" value="25" data-n="Laundry, wash and fold"><span>Laundry, wash and fold <em>$25</em></span></label></fieldset>
+  </div>
+  <form class="ticket" id="form" novalidate>
+    <p class="tl">Your estimate</p><p class="amt"><b id="amt">$0</b> <span id="per"></span></p><ul id="lines"></ul>
+    <label>Name<input name="name" autocomplete="name" required></label><label>Email or phone<input name="reach" required></label><label>ZIP code<input name="zip" inputmode="numeric" maxlength="5" pattern="\d{5}" required></label><label>First visit<input name="date" type="date" required></label>
+    <button class="btn big">Request this visit</button><p class="msg" role="status"></p><p class="small">An estimate, not a bill. We confirm the final price before anyone picks up a cloth.</p>
+  </form>
+</section>
+
+<section class="homes" id="homes">
+  <div class="intro"><h2>What a visit covers</h2><p>The list our team works from is the list you see here. Pick a room.</p></div>
+  <div class="rooms"><div class="tabs" role="tablist"></div><div class="panel"><img id="rimg" src="img/kitchen.jpg" alt=""><ul id="rlist" aria-live="polite"></ul></div></div>
+  <div class="packs">
+    <article><h3>Regular clean</h3><p>The full room list, weekly, fortnightly or monthly. Same team, same day.</p><b>From $98 a visit</b></article>
+    <article><h3>Deep clean</h3><p>Baseboards, grout, behind the appliances. Best before starting a regular plan, or once each spring.</p><b>From $240</b></article>
+    <article><h3>Moving day</h3><p>Empty rooms, cupboards inside and out, ready for the landlord's walkthrough or the new keys.</p><b>From $290</b></article>
+  </div>
+</section>
+
+<section class="work" id="workplaces"><img src="img/office.jpg" alt="Small office with desks by the window" loading="lazy"><div><h2>Offices, studios, clinics and shops</h2><p>We clean before you open or after you close. You get one monthly invoice, a named supervisor, and a shared checklist that shows what was done and when.</p><ul><li>Evenings and early mornings, including Sundays</li><li>Supplies restocked, from soap to bin liners</li><li>Key holding agreement in writing</li></ul><a class="btn" href="#quote" data-kind="office">Price my workplace</a></div></section>
+
+<section class="promise"><h2>Letting someone into your home is a big ask</h2><div><p><b>You will know who is coming.</b> Names and photos arrive the day before. If someone is ill, we call you first.</p><p><b>Not right? We come back.</b> Tell us within 24 hours and we re-clean that room at no charge.</p><p><b>No contract to escape.</b> Skip, pause or stop with 48 hours' notice, by text if you like.</p><p><b>Safe around kids and pets.</b> Fragrance-free products as standard. Ask and we will send the full list.</p></div></section>
+
+<section class="area" id="area"><div><h2>Do we come to you?</h2><p>Type your ZIP code to check.</p><form id="zipf" novalidate><label class="vh" for="zip">ZIP code</label><input id="zip" inputmode="numeric" maxlength="5" placeholder="78704"><button class="btn">Check</button></form><p id="zmsg" role="status"></p></div><div class="hoods" id="hoods"></div></section>
+
+<section class="faq" id="questions"><h2>Before you ask</h2><div>
+<details><summary>Do I need to be home?</summary><p>No. Most clients leave a key or a door code. We keep codes out of email and give keys back the day you ask.</p></details>
+<details><summary>Do you bring your own supplies?</summary><p>Yes, everything including the vacuum. If you prefer your own products, leave them on the counter.</p></details>
+<details><summary>What if my place is really messy?</summary><p>Then a deep clean first makes sense. Send two or three photos and we will tell you how long it will take before you commit.</p></details>
+<details><summary>How do I pay?</summary><p>By card after each visit. Workplaces are invoiced monthly.</p></details></div></section>
+</main>
+<footer><p class="big">Tidewell</p><div><p><a href="tel:+15125550163">(512) 555-0163</a><br><a href="mailto:hello@tidewell.example">hello@tidewell.example</a></p><p>Mon to Sat, 7 am to 8 pm<br>Sunday, workplaces only</p><p class="c">Concept project designed and built by Craftlane Studio. Tidewell is a fictional company; its prices, area and policies are illustrative.</p></div></footer>
+<script src="js/main.js"></script></body></html>

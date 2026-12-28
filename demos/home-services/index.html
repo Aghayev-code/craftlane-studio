@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixwright | Home repairs and improvements in Leeds</title>
+<meta name="description" content="Plumbing, electrics, joinery, painting and roofs from one local team. Point at the problem and see what it usually costs. Concept project by Craftlane Studio.">
+<link rel="icon" href="img/icon.svg"><link rel="preload" href="fonts/ZillaSlab-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<a class="skip" href="#quote">Skip to quote form</a>
+<p class="concept">Concept project by Craftlane Studio<span>. Fixwright is a fictional company.</span></p>
+<header><a class="logo" href="#top"><img src="img/icon.svg" alt="">Fixwright</a><button class="burger" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="#work">Recent work</a><a href="#how">How it goes</a><a href="#area">Where we work</a><a class="ph" href="tel:+441134960127">0113 496 0127</a></nav></header>
+<main id="top">
+<section class="stage">
+  <div id="house" class="house"><img class="poster" src="img/house-poster.webp" alt="Cutaway illustration of a two-storey house showing bathroom, bedroom, kitchen, living room and roof"></div>
+  <div class="panel" id="panel" aria-live="polite"></div>
+  <div class="tools"><div id="roomtabs" role="group" aria-label="Parts of the house"></div><button id="eve" aria-pressed="false" hidden>Turn the lights on</button></div>
+</section>
+<a id="cart" class="cart" href="#quote" hidden><b></b><span>Send it for a quote</span></a>
+
+<section class="work" id="work"><div class="wh"><h2>Finished, swept up, photographed</h2><p>Concept imagery. On a live site this gallery holds the company's own job photos, each with the price paid.</p></div>
+  <div class="gal"><figure><img src="img/job-1.jpg" alt="Renovated kitchen with fitted units" loading="lazy"><figcaption><b>Kitchen refit</b> Headingley. New units, worktop, sockets moved. Nine days.</figcaption></figure><figure><img src="img/job-2.jpg" alt="Tiled bathroom with new basin" loading="lazy"><figcaption><b>Bathroom, start to finish</b> Roundhay. Six days, one toilet always working.</figcaption></figure><figure><img src="img/job-3.jpg" alt="Carpenter working at a bench" loading="lazy"><figcaption><b>Made-to-measure shelving</b> Chapel Allerton. Built in our shop, fitted in a morning.</figcaption></figure><figure><img src="img/job-4.jpg" alt="Freshly painted room" loading="lazy"><figcaption><b>Three rooms painted</b> Meanwood. Two coats, no drips, four days.</figcaption></figure></div></section>
+
+<section class="how" id="how"><h2>How a job goes</h2><ol>
+  <li><h3>You show us</h3><p>Pick it on the house or send photos. Most small jobs are priced from that alone.</p></li>
+  <li><h3>We price it in writing</h3><p>A fixed figure within one working day, with parts and labour split out. If we need to visit first, the visit is free.</p></li>
+  <li><h3>We turn up</h3><p>You get a two-hour window and a text when we are on the way. Shoe covers on, dust sheets down.</p></li>
+  <li><h3>You check it, then pay</h3><p>Walk round with us. If something is not right we fix it before the invoice goes out. Labour is guaranteed for twelve months.</p></li></ol></section>
+
+<section class="team"><img src="img/team.jpg" alt="Tradesperson at work with hand tools" loading="lazy"><div><h2>Five trades, one van, one number</h2><p>Fixwright is a small team: a plumber, an electrician, two joiners and a decorator who have worked on the same jobs for years. You deal with one person from first call to final sweep.</p><p>Electrical and gas work is only ever done by the person qualified to do it, and you get the certificate the same day.</p></div></section>
+
+<section class="area" id="area"><div><h2>Where we work</h2><p>Leeds and the villages around it. Put in your postcode and we will tell you if you are on the round.</p><form id="pcf"><label class="vh" for="pc">Postcode</label><input id="pc" placeholder="LS6 2AB" autocomplete="postal-code"><button class="btn">Check</button></form><p id="pcm" role="status"></p></div>
+  <ul><li>Headingley</li><li>Chapel Allerton</li><li>Roundhay</li><li>Meanwood</li><li>Horsforth</li><li>Kirkstall</li><li>Moortown</li><li>Armley</li><li>Pudsey</li><li>Garforth</li></ul></section>
+
+<section class="quote" id="quote"><div><h2>Your job list</h2><ul id="joblist"></ul><p class="alt">Rather talk? <a href="tel:+441134960127">0113 496 0127</a>, Monday to Saturday, 7.30 am to 6 pm. Burst pipe? Ring at any hour.</p></div>
+  <form id="qf" novalidate><label class="full">What needs doing?<textarea name="note" rows="4" placeholder="The kitchen tap drips when it's off and the cupboard below smells damp."></textarea></label><label>Name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel" pattern="[\d\s+()]{7,}"></label><label>Postcode<input name="pc" required autocomplete="postal-code"></label><label>When suits?<select name="when"><option>As soon as possible</option><option>In the next two weeks</option><option>Just planning</option></select></label><label class="full file"><input type="file" id="photos" accept="image/*" multiple><span id="pn">Add photos (optional)</span></label><button class="btn full">Send for a quote</button><p class="msg full" role="status"></p></form></section>
+</main>
+<footer><b>Fixwright</b><p>Unit 4, Mill Yard, Leeds (fictional address)<br><a href="mailto:office@fixwright.example">office@fixwright.example</a></p><p>Concept project designed and built by Craftlane Studio. Fixwright is a fictional company. Jobs, prices and people are illustrative.</p></footer>
+<script type="module" src="js/main.js"></script></body></html>

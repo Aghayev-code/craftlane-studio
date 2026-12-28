@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kilo House | Strength gym in Logan Square, Chicago</title>
+<meta name="description" content="A small coached strength gym. Classes of eight, four programs, plain monthly pricing. Concept project by Craftlane Studio.">
+<link rel="icon" href="img/icon.svg"><link rel="preload" href="fonts/BigShoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="concept">Concept project by Craftlane Studio<span>. Kilo House is a fictional gym.</span></p>
+<header class="top">
+  <a class="logo" href="#main" aria-label="Kilo House home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#E3241B"/><circle cx="20" cy="20" r="12.5" fill="none" stroke="#EFEFEB" stroke-width="1.6"/><circle cx="20" cy="20" r="5" fill="#EFEFEB"/></svg>Kilo House</a>
+  <button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="#week">Membership</a><a href="#programs">Programs</a><a href="#timetable">Timetable</a><a href="#coaches">Coaches</a><a class="btn small" href="#start">Book a free consult</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+  <img src="img/hero.jpg" alt="Lifter gripping a loaded barbell on the gym floor" fetchpriority="high">
+  <div class="hero-copy">
+    <h1>Get strong<br>on purpose.</h1>
+    <div><p>Coached barbell training in groups of eight. You get a written plan, a coach who knows your numbers, and a rack that is actually free.</p>
+    <a class="btn" href="#start">Book a free consult</a><a class="txt" href="#timetable">See this week's classes</a></div>
+  </div>
+</section>
+
+<section class="week" id="week">
+  <div class="week-head"><h2>Load your week</h2><p>Each plate is one coached session a week. Slide on as many as you will honestly turn up for and we will show you what it costs.</p></div>
+  <div class="rig" role="group" aria-label="Choose sessions per week">
+    <div class="bar" id="bar" aria-hidden="true"><i class="shaft"></i><i class="collar l"></i><i class="collar r"></i><span class="stack l"></span><span class="stack r"></span></div>
+    <div class="controls"><button id="less" aria-label="Remove a session">−</button><output id="count" aria-live="polite"></output><button id="more" aria-label="Add a session">+</button></div>
+  </div>
+  <div class="plan" aria-live="polite"><div><h3 id="pname"></h3><p id="pdesc"></p></div><p class="price"><b id="pprice"></b> a month<small id="pper"></small></p><a class="btn" id="pcta" href="#start">Start with this plan</a></div>
+  <p class="fine">No joining fee. Thirty days' notice to cancel. Freeze for up to two months a year.</p>
+</section>
+
+<section class="programs" id="programs">
+  <h2>Four programs, one per plate</h2>
+  <div class="plist">
+    <details open style="--p:#1E8F4E"><summary><span class="plate">10</span><b>Foundations</b><em>New to lifting</em></summary><div><p>Six weeks to learn the squat, hinge, press and pull with light loads and a lot of feedback. You finish with a baseline and a training log you can read.</p><ul><li>2 sessions a week</li><li>Groups of six</li><li>No experience needed</li></ul></div></details>
+    <details style="--p:#F2B705;--t:#141517"><summary><span class="plate">15</span><b>Engine</b><em>Conditioning</em></summary><div><p>Rowers, sleds, carries and kettlebells. Hard work for your lungs, kind to your joints, and scaled to the person doing it.</p><ul><li>45 minutes</li><li>Groups of eight</li><li>Any level</li></ul></div></details>
+    <details style="--p:#1B56C4"><summary><span class="plate">20</span><b>Barbell Club</b><em>Intermediate</em></summary><div><p>Twelve-week strength blocks built around the big three. Your working weights are set from your own numbers, and reviewed every fourth week.</p><ul><li>75 minutes</li><li>Groups of eight</li><li>After Foundations, or by assessment</li></ul></div></details>
+    <details style="--p:#E3241B"><summary><span class="plate">25</span><b>One to one</b><em>Personal coaching</em></summary><div><p>For a specific goal, a return from injury with your physio's sign-off, or a schedule that does not fit a timetable. One coach, one plan, your hours.</p><ul><li>60 minutes</li><li>$85 a session</li><li>In person or hybrid</li></ul></div></details>
+  </div>
+  <img src="img/floor.jpg" alt="Racks and plates on the training floor" loading="lazy">
+</section>
+
+<section class="tt" id="timetable">
+  <div class="tt-head"><h2>Timetable</h2><div class="filters" role="group" aria-label="Filter classes"><button aria-pressed="true" data-f="all">Everything</button><button aria-pressed="false" data-f="Foundations">Foundations</button><button aria-pressed="false" data-f="Engine">Engine</button><button aria-pressed="false" data-f="Barbell Club">Barbell Club</button></div></div>
+  <div class="days" role="tablist" aria-label="Day"></div>
+  <div class="slots" id="slots" role="tabpanel" aria-live="polite"></div>
+</section>
+
+<section class="coaches" id="coaches">
+  <h2>The people counting your reps</h2>
+  <div class="cgrid">
+    <article><img src="img/coach-1.jpg" alt="Coach Dana Okafor with a bar across her back" loading="lazy"><h3>Dana Okafor</h3><p>Head coach. Runs Barbell Club and writes every strength block. Will film your third rep, not your first.</p></article>
+    <article><img src="img/coach-2.jpg" alt="Coach Marcus Bell in the squat rack" loading="lazy"><h3>Marcus Bell</h3><p>Leads Engine and the early shift. Former rower, patient with people who say they hate cardio.</p></article>
+    <article><img src="img/coach-3.jpg" alt="Coach Iris Novak with a training rope" loading="lazy"><h3>Iris Novak</h3><p>Teaches Foundations. If you have never touched a barbell, you want Iris on your first day.</p></article>
+  </div>
+</section>
+
+<section class="start" id="start">
+  <div><h2>Start with a conversation, not a contract</h2><p>Thirty minutes with a coach. We talk about what you want, look at how you move, and tell you honestly which program fits. If it is not us, we will say so.</p>
+  <dl><dt>Find us</dt><dd>2214 N Milwaukee Ave (fictional address)<br>Logan Square, Chicago</dd><dt>Open</dt><dd>Mon to Fri, 6 am to 9 pm<br>Sat and Sun, 8 am to 2 pm</dd><dt>Talk</dt><dd><a href="tel:+13125550148">(312) 555-0148</a><br><a href="mailto:hello@kilohouse.example">hello@kilohouse.example</a></dd></dl></div>
+  <form id="form" novalidate>
+    <label>Your name<input name="name" autocomplete="name" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <label>What are you after?<select name="goal"><option>Learn to lift safely</option><option>Get stronger</option><option>Get fitter</option><option>Come back from a break or injury</option></select></label>
+    <label>Sessions a week<select name="sessions" id="fs"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+    <label class="full">Anything we should know?<textarea name="note" rows="3"></textarea></label>
+    <button class="btn full">Request my consult</button><p class="msg full" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><span>Kilo House</span><p>Concept website designed and built by Craftlane Studio. The gym, its coaches and its prices are fictional. People pictured are models in stock photos.</p></footer>
+<a class="stick btn" href="#start">Book a free consult</a>
+<script src="js/main.js"></script>
+</body></html>
